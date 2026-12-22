@@ -20,6 +20,14 @@ python symptom_model.py          # trains the symptom model (synthetic data if n
 streamlit run app.py
 ```
 
+## Deploy on Streamlit Community Cloud
+
+1. Open [share.streamlit.io](https://share.streamlit.io/) and connect the GitHub account that can access this repository.
+2. Choose **Create app** and select repository `rahulkhichar072925-hue/Medical-AI-Assistant`, branch `main`, and entrypoint `app.py`.
+3. Deploy. Community Cloud installs Python dependencies from `requirements.txt` and the OCR system package from `packages.txt`.
+
+The deployed app includes model files and the tabular datasets committed to this repository. The multi-gigabyte raw chest X-ray archive and local `.venv` are excluded. The image model checkpoint is included. Scanned-PDF and image OCR needs Tesseract, installed from `packages.txt`.
+
 ## Interface
 - Use the sidebar Menu to switch between Home, Symptoms, Imaging, Lab reports, and Model information. Sidebar preferences include language, the plain-language safety note, larger text, higher contrast, and an interactive RGB accent color.
 - The Home page provides a short project overview and buttons to open each workspace section.
